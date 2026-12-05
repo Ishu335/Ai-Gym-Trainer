@@ -15,6 +15,7 @@ def main():
 
     #SideBar
     style_side_bar()
+    
     render_sidebar()
 if __name__ =="__main__":
     main()
