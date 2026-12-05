@@ -5,13 +5,10 @@ def render_login_wall():
         return True
     
     load_login_css()
-    # st.image(
-    #     "static/assets/body builder.png",
-    #     use_container_width=True
-    # )
+  
     st.title("🏋️ RepVision AI")
-
     st.markdown("""
+    
     ### 🤖 Your Real-Time AI Fitness Coach
 
     **RepVision AI** uses computer vision to track your movements,

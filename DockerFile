@@ -1,0 +1,19 @@
+services :
+    python :
+        image :ai_atendence
+        restart : always
+        ports :
+            - "5000:5000"
+        run : pip install -r requirements.txt
+        cmd : streamlit run main.py
+    mysql :
+        image : mysql:5.7
+        restart : always
+        environment :
+            MYSQL_ROOT_PASSWORD : rootpassword
+            MYSQL_DATABASE : attendance_db
+            MYSQL_USER : user
+            MYSQL_PASSWORD : userpassword
+        ports :
+            - "3306:3306"
+   
